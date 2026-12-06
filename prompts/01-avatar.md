@@ -7,3 +7,9 @@ Tool: Adobe Photoshop (web) – Generative Fill – model: Nano Banana
 ```
 
 Result: [`../imagenes/avatar.png`](../imagenes/avatar.png)
+
+## Avatar – full body (pixel art)
+
+```
+Retro 16-bit pixel art avatar portrait of a young man with messy black hair and fair white skin, wearing black gaming headphones and a black hoodie. Centered bust-up character icon, isolated on a pure solid white background, clean crisp pixel edges, no shadows, vibrant colors, indie game character portrait style.
+```
