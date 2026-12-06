@@ -14,6 +14,9 @@ There is a new Christmas thief: **the AI Grinch**.
 He wears a black **"IA"** hoodie and fills his sack with every graphics card on Earth to feed the AIs.
 No cards are left for programmers. Not even Christmas cards.
 
+The Grinch stole Christmas. AI is stealing our GPUs.
+**This year, there will be no graphics cards under the tree.**
+
 So this Christmas, my PC says **ERROR 404: Ugly Christmas Sweater Not Found**.
 
 ## The Sweater
