@@ -8,18 +8,33 @@
 
 A gamer's room on Christmas Eve. The monitors say **ERROR 404**, the PC overheats, the cat panics, and I wear my ugly sweater. The green binary code at the top spells **FELIZ** ("happy").
 
+## The Story
+
+There is a new Christmas thief: **the AI Grinch**.
+He wears a black **"IA"** hoodie and fills his sack with every graphics card on Earth to feed the AIs.
+No cards are left for programmers. Not even Christmas cards.
+
+So this Christmas, my PC says **ERROR 404: Ugly Christmas Sweater Not Found**.
+
 ## The Sweater
 
-![Avatar wearing the sweater](imagenes/sueter%2Bavatar.png)
+![Ugly Christmas sweater](imagenes/sueter.png)
 
-Pixel-art story knitted on the front: Santa chases a boy carrying a burning PC, while a green elf in an "IA" hoodie steals the gifts. Scared reindeer on the sleeves.
+Pixel-art story knitted on the front:
+
+- The **AI thief** in the "IA" hoodie runs off with a sack full of graphics cards.
+- A programmer tries to save the last PC, but it is already on fire.
+- **Santa** runs in with a fire extinguisher.
+- Scared **reindeer** watch from the sleeves.
+
+![Avatar wearing the sweater](imagenes/sueter%2Bavatar.png)
 
 ## How I made it
 
 | Step | What | Image |
 |---|---|---|
 | 1 | Avatar of me | [avatar.png](imagenes/avatar.png) |
-| 2 | Sweater | [sueter+avatar.png](imagenes/sueter%2Bavatar.png) |
+| 2 | Sweater | [sueter.png](imagenes/sueter.png) |
 | 3 | Card background | [targeta.png](imagenes/targeta.png) |
 | 4 | Join, fix and color | [tageta final.png](imagenes/tageta%20final.png) |
 
